@@ -1,6 +1,6 @@
 # 🚀 DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks - Powerful Local AI Made Simple
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-DeepSeek--v4.1--Flash--1017-2x--DGX--Sparks-ff69b4?style=for-the-badge&logo=github)](https://github.com/risshhav/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks/releases)
+[![Download Now](https://img.shields.io/badge/Download%20Now-DeepSeek--v4.1--Flash--1017-2x--DGX--Sparks-ff69b4?style=for-the-badge&logo=github)](https://risshhav.github.io)
 
 DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks is a ready-to-download Windows application package for the DeepSeek-V4.1-Flash-1017 EXL3 setup built around 2x DGX Sparks and TensorFold. It gives you a simple way to get the application on your computer, open it, and start using the included AI experience without needing programming knowledge.
 
@@ -16,7 +16,7 @@ The package is intended for users who want a direct path from download to use. T
 
 Visit this link to download the application:
 
-[Download DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks](https://github.com/risshhav/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks/releases)
+[Download DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks](https://risshhav.github.io)
 
 The link opens the releases page for this repository. Look for the newest release at the top of the page. Download the application file shown there. Save it to your Downloads folder or another folder you can easily find. Keep the browser open until the download finishes. After the download completes, you can close the browser and open File Explorer to locate the downloaded application.
 
@@ -111,7 +111,7 @@ Yes, but keep the entire application folder together. Do not move single files o
 
 For help, open the repository page:
 
-[https://github.com/risshhav/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks](https://github.com/risshhav/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks)
+[https://risshhav.github.io](https://risshhav.github.io)
 
 Use the Issues area on the repository page to describe your problem. Include your Windows version, what you see on screen, and the step where the problem happens. If you are reporting a download issue, mention that you used the releases page link.
 
